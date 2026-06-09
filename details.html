@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokémon Details</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body class="details-body">
+
+  <header>
+    <div class="header-inner">
+      <a href="index.html" class="back-btn">← Back</a>
+      <div class="logo-wrap">
+        <span class="pokeball-icon">⬤</span>
+        <h1 class="logo">Pokédex</h1>
+      </div>
+    </div>
+    <div class="header-line"></div>
+  </header>
+
+  <main>
+    <div id="loading" class="loading-screen">
+      <div class="pokeball-loader"></div>
+      <p>Loading Pokémon…</p>
+    </div>
+    <div id="detail-card" class="detail-card hidden"></div>
+  </main>
+
+  <footer>
+    <p>Data from <a href="https://pokeapi.co" target="_blank">PokéAPI</a></p>
+  </footer>
+
+  <script src="details.js"></script>
+</body>
+</html>

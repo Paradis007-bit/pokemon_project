@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pokédex</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Rajdhani:wght@400;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <div class="logo-wrap">
+        <span class="pokeball-icon">⬤</span>
+        <h1 class="logo">Pokédex</h1>
+      </div>
+      <p class="subtitle">Explore the first <strong>50</strong> Pokémon</p>
+    </div>
+    <div class="header-line"></div>
+  </header>
+
+  <main>
+    <div id="loading" class="loading-screen">
+      <div class="pokeball-loader"></div>
+      <p>Loading Pokémon…</p>
+    </div>
+    <div id="grid" class="pokemon-grid hidden"></div>
+  </main>
+
+  <footer>
+    <p>Data from <a href="https://pokeapi.co" target="_blank">PokéAPI</a></p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
